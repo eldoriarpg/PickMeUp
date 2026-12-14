@@ -23,7 +23,7 @@ bstats = "org.bstats:bstats-bukkit:3.2.1"
 jetbrains-annotations = "org.jetbrains:annotations:26.1.0"
 paper = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
 
-bentobox = "world.bentobox:bentobox:2.7.0"
+bentobox = "world.bentobox:bentobox:3.26.0"
 griefprevention = "com.github.TechFortress:GriefPrevention:18.0.0"
 towny = "com.palmergames.bukkit.towny:towny:0.103.2.15"
 plotsquared-core = { module = "com.intellectualsites.plotsquared:plotsquared-core", version.ref = "plotsquared" }

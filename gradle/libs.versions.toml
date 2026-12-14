@@ -1,6 +1,6 @@
 [versions]
 utilities = "3.7.0"
-jackson = "3.3.0"
+jackson = "3.3.1"
 jackson-annotations = "2.23"
 paper = "1.21.11-R0.1-SNAPSHOT"
 junit = "6.1.3"
@@ -28,7 +28,7 @@ griefprevention = "com.github.TechFortress:GriefPrevention:18.0.0"
 towny = "com.palmergames.bukkit.towny:towny:0.103.2.15"
 plotsquared-core = { module = "com.intellectualsites.plotsquared:plotsquared-core", version.ref = "plotsquared" }
 plotsquared-bukkit = { module = "com.intellectualsites.plotsquared:plotsquared-bukkit", version.ref = "plotsquared" }
-worldguard-bukkit = "com.sk89q.worldguard:worldguard-bukkit:7.0.21"
+worldguard-bukkit = "com.sk89q.worldguard:worldguard-bukkit:7.0.22"
 huskclaims-bukkit = { module = "net.william278.huskclaims:huskclaims-bukkit", version.ref = "huskclaims" }
 guice = "com.google.inject:guice:7.0.0"
 redprotect-core = "io.github.fabiozumbi12.RedProtect:RedProtect-Core:8.1.2"

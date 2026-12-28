@@ -6,7 +6,7 @@ paper = "1.21.11-R0.1-SNAPSHOT"
 junit = "6.1.3"
 huskclaims = "1.5.10"
 palantir = "2.102.0"
-plotsquared = "7.6.1"
+plotsquared = "7.7.0"
 
 [libraries]
 eldoutil-plugin = { module = "de.eldoria.util:plugin", version.ref = "utilities" }
